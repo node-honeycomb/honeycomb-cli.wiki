@@ -1,5 +1,12 @@
 <h2 align="center">honeycomb-cli@Beta</h2>
 
+### 系统支持
+
+| [<img src="https://github.com/cctv1005s/os-support-badage/raw/master/linux.png" alt="Linux" width="24px" height="24px" />](https://github.com/cctv1005s/os-support-badage/)</br>Linux | [<img src="https://github.com/cctv1005s/os-support-badage/raw/master/mac.png" alt="OSX" width="24px" height="24px" />](https://github.com/cctv1005s/os-support-badage/)</br> OXS | [<img src="https://github.com/cctv1005s/os-support-badage/raw/master/windows.png" alt="Windos" width="24px" height="24px" />](https://github.com/cctv1005s/os-support-badage/)</br> Windos |
+| --------- | --------- | --------- |
+| CentOS/Ubuntu | OXS | Win7/Win10 |
+
+
 ### 说明
 
 在[v0.2.14](https://www.npmjs.com/package/honeycomb-cli/v/0.2.14)版本及之前的honeycomb-cli工具都有比较大的windows兼容性问题,经过改造,已经全部实现跨平台的兼容,并且加入了更多的可配置的特性,发布在[beta版本](https://www.npmjs.com/package/honeycomb-cli/v/0.2.20)
