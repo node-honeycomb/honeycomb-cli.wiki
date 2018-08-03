@@ -8,4 +8,10 @@
 **最终的结果**是你必须把代码文件放到项目目录下的 `out/release` 目录下, 等待后续的打包处理。
 
 ### 自定义举例
-TO BE CONTINUED...
+
+#### 情景1: 不使用`honeypack`打包,使用`webpack`打包
+
+TO BE CONTINUED;
+
+#### 情景2: 后端代码需要使用typescript编译才能使用
+
