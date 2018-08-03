@@ -56,4 +56,4 @@ honeycomb config KEY VALUE
 
 You can use `honeycomb --help` and `honeycomb COMMAND --help` to get full commands and full options.
 
-For Windows compatibility problem, please see [honeycom-cli@beta](https://github.com/node-honeycomb/honeycomb-cli/wiki/beta%E7%89%88%E6%96%87%E6%A1%A3)
+✔️For Windows compatibility problem, please see [honeycom-cli@beta](https://github.com/node-honeycomb/honeycomb-cli/wiki/beta%E7%89%88%E6%96%87%E6%A1%A3)
