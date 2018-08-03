@@ -39,7 +39,7 @@ honeycomb start [-p port] [-o domain] [--inspect]
 
 + `port`, app监听端口,默认是 8001
 + `-o domain`, app启动之后,自动打开浏览器
-+ `--inspect` 打开调试模式, 具体可参见[调试指南](https://www.yuque.com/honeycomb/honeycomb/kfmz56)
++ `--inspect` 打开调试模式, 具体可参见[开发调试](https://www.yuque.com/honeycomb/honeycomb/kfmz56#em5png)
 
 #### App打包
 
