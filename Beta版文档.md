@@ -49,6 +49,14 @@ honeycomb package [-env env]
 
 + `env`, 选择打包时使用的配置, 默认是`production`
 
++ 目前支持两种打包模式：
+
+| 模式 | 设置方式 | 说明 | 版本支持 | 兼容性 |
+| ------- | ------- | ------- | ------- | ------- |
+| node | 在`package.json`中设置 `"pack-mode": "node"` 或 删掉makefile | 使用纯node进行代码打包, 如需修改, 请参考[打包定制](https://github.com/node-honeycomb/honeycomb-cli/wiki/%E5%AE%9A%E5%88%B6%E6%89%93%E5%8C%85%E6%B5%81%E7%A8%8B) | v0.2.20版本及之后支持 | 全平台兼容 |
+| make | 默认使用make 执行 makefile 来打包, 或设置`"pack-mode": "make"`强制使用 | 使用make进行打包,语法参见[makefile](https://cn.bing.com/search?q=makefile+%E8%AF%AD%E6%B3%95&qs=n&form=QBLH&sp=-1&pq=makefile+%E8%AF%AD%E6%B3%95&sc=8-8&sk=&cvid=B50FC745297C403289DCC5441ACEC827) | 所有版本支持 | 在windows下兼容性较差 |
+
+
 #### 全局设置
 honeycomb-cli使用HOME目录下的.honeycomb.json来进行全局设置
 
