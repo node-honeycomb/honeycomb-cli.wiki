@@ -39,6 +39,7 @@ honeycomb start [-p port] [-o domain] [--inspect]
 
 + `port`, app监听端口,默认是 8001
 + `-o domain`, app启动之后,自动打开浏览器
++ `--inspect` 打开调试模式, 
 
 #### App打包
 
