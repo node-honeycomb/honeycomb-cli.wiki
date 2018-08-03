@@ -64,7 +64,7 @@ honeycomb-cli使用HOME目录下的.honeycomb.json来进行全局设置
 // 展示某一个key, eg. honeycomb config registry
 honeycomb config KEY
 
-// 这是某一个key, eg. honeycomb config registry https://registry.npm.taobao.org
+// 设置某一个key, eg. honeycomb config registry https://registry.npm.taobao.org
 honeycomb config KEY VALUE
 ```
 
