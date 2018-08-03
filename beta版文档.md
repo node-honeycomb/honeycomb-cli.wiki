@@ -1,4 +1,4 @@
-<h2 align="center">honeycomb-cli@Beta</h2>
+<h2 align="center">honeycomb-cli@beta</h2>
 
 ### 系统支持
 
